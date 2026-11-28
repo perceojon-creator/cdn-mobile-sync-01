@@ -1,0 +1,9 @@
+﻿{
+    "notes":  "Actualización v1.1: mejoras de seguridad, rendimiento y sincronización.",
+    "versionName":  "1.1",
+    "sha256":  "481f3191b6ae5c0be0957e08cea3b28c221a7ca36d785688bb3c8d12aa0cb348",
+    "versionCode":  2,
+    "mandatory":  false,
+    "minSupportedCode":  1,
+    "apkUrl":  "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.1/app-update.apk"
+}
