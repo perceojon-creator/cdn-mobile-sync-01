@@ -1,9 +1,9 @@
 ﻿{
-    "notes":  "Actualización v1.1: mejoras de seguridad, rendimiento y sincronización.",
-    "versionName":  "1.1",
-    "sha256":  "481f3191b6ae5c0be0957e08cea3b28c221a7ca36d785688bb3c8d12aa0cb348",
-    "versionCode":  2,
+    "notes":  "Actualización v1.2: acceso directo 100% por WhatsApp, mejoras de seguridad y estabilidad.",
+    "versionName":  "1.2",
+    "sha256":  "5429ebd8fcee7016549e30608921df354d65f003bcdbb61fd8b1dc2f9fe26922",
+    "versionCode":  3,
     "mandatory":  false,
     "minSupportedCode":  1,
-    "apkUrl":  "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.1/app-update.apk"
+    "apkUrl":  "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.2/app-update.apk"
 }
