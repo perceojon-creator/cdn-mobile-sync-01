@@ -1,9 +1,9 @@
 {
-    "notes":  "Actualización v1.4: DB mínimo privilegio, privacidad dispositivo compartido, cola duradera de borrado y coordenadas aproximadas.",
-    "versionName":  "1.4",
-    "sha256":  "0b454bf9959cef93fd405a6529c78d91f59ae09da1b084964b8d0498bb37dc2c",
-    "versionCode":  5,
+    "notes":  "Actualización v1.5: rediseño institucional completo, 8 categorías ciudadanas, Obras Municipales en Inicio, ubicación sin coordenadas y mejoras de seguimiento.",
+    "versionName":  "1.5",
+    "sha256":  "e8fbc906523d01508685740dc2fcad70e53c4eacef492c98ef49c477514a584f",
+    "versionCode":  6,
     "mandatory":  false,
     "minSupportedCode":  1,
-    "apkUrl":  "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.4/app-update.apk"
+    "apkUrl":  "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.5/app-update.apk"
 }
