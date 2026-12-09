@@ -1,9 +1,9 @@
 {
-    "notes": "Actualización v1.7: más seguridad para tu cuenta. Al crear tu cuenta, recuperarla o cambiar de número, la app te pide tu número de WhatsApp y el código solo vale si llega desde ese número. También te avisa al momento si eliges un video en un formato que no se admite.",
-    "versionName": "1.7",
-    "sha256": "d83a9d106031719f0e8387ff3bcd83b0e16ae0110e9dd0118c5436c30e35527a",
-    "versionCode": 8,
-    "mandatory": true,
-    "minSupportedCode": 1,
-    "apkUrl": "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.7/app-update.apk"
+    "notes":  "Actualización v1.8: tipografía institucional local Barlow + Inter, ajustes móviles en categorías y tablero del recinto, y mejoras visuales de Ecuador Vive.",
+    "versionName":  "1.8",
+    "sha256":  "bbd5c8d1370cfe7eaa182ad9bc28cdfe759cfbde226c54612b364f9a4a499368",
+    "versionCode":  9,
+    "mandatory":  false,
+    "minSupportedCode":  1,
+    "apkUrl":  "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.8/app-update.apk"
 }
