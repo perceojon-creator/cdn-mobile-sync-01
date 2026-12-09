@@ -1,9 +1,9 @@
 {
-    "notes": "Actualización v1.6: la app se conecta al nuevo servidor de la Alcaldía. Es necesaria para seguir enviando y consultando reportes.",
-    "versionName": "1.6",
-    "sha256": "1e4b6edb035f61b64094eac538c1f3ca39d0d79e65d62f5e6cf7e1bb491ad13b",
-    "versionCode": 7,
+    "notes": "Actualización v1.7: más seguridad para tu cuenta. Al crear tu cuenta, recuperarla o cambiar de número, la app te pide tu número de WhatsApp y el código solo vale si llega desde ese número. También te avisa al momento si eliges un video en un formato que no se admite.",
+    "versionName": "1.7",
+    "sha256": "d83a9d106031719f0e8387ff3bcd83b0e16ae0110e9dd0118c5436c30e35527a",
+    "versionCode": 8,
     "mandatory": true,
     "minSupportedCode": 1,
-    "apkUrl": "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.6/app-update.apk"
+    "apkUrl": "https://github.com/perceojon-creator/cdn-mobile-sync-01/releases/download/v1.7/app-update.apk"
 }
